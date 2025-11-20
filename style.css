@@ -1,0 +1,120 @@
+/*Estilização geral*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Segoe Ui;
+    line-height: 1.6;
+    background-color: #b998b3;
+    color: black;
+}
+
+/*Estilização do menu*/
+ header {
+    background-color: #b998b3;
+    color: white;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 4px grey;
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+}
+nav ul li {
+    display: inline;
+    margin: 0 20px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 15px;
+    transition: background-color 0.3s;
+}
+nav ul li a:hover {
+    background-color: #77779d;
+    border-radius: 5px;
+}
+
+/* Estilização das seções*/
+section {
+    padding: 60px 5%;
+    margin-bottom: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 5px black;
+    scroll-margin-top: 80px;
+}
+
+section h2 {
+    color: #77779d;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #77779d;
+    padding-bottom: 10px;
+}
+
+/*Estilização do formulário de contato*/
+#contato form div {
+    margin-bottom: 15px;
+}
+
+#contato label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+#contato input[type="text"],
+#contato input[type="email"],
+#contato textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    font-family: Segoe Ui, sans-serif;
+}
+#contato textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+#contato button[type="submit"]:hover {
+    background-color: #91c09e;
+    color: black;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+#contato button[type="submit"]:hover {
+    background-color: #91c09e;
+}
+
+#feedbackMessage {
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    display: none;
+}
+
+.success {
+    background-color: #91c09e;
+    color: white;
+    border: 1px solid #91c09e;
+}
+
+.error {
+    background-color: #ff8776;
+    color: white;
+    border: 1px solid #ff8776;
+}

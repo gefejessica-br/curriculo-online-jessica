@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifólio Online da Jéssica Gefe</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    
+    <header>
+        <nav>
+            <ul>
+                <!--configurando as seções da âncora-->
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portifolio">Portifólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<!--dados de cada seção-->
+<section id="sobre">
+    <h2>Sobre mim</h2>
+    <p>Olá, meu nome é Jéssica Gefe, tenho 20 anos e tenho dois hobbies principais: <br>
+        Passar tempo com minha família e amigos, principalmente assistindo filmes; <br> 
+        Visitar a praia sempre que posso, sou sortuda dela estar tão perto. <br>
+        <br>
+        Obrigada pela sua visita e interesse em meus trabalhos! Espero que entre em contato.
+    </p>
+</section>
+
+<section id="formacao">
+    <h2>Formação</h2>
+    <p>Ensino médio completo: concluído em 2022<br>
+        Ensino superior em Ciência de Dados incompleto: conclusão em 2027<br>
+        Conhecimento em Inglês avançado: concluído em 2020<br>
+        Conhecimento em Pacote Office avançado: concluído em 2022<br>
+        Cursos de Vendas: concluído em 2023
+    </p>
+</section>
+
+<section id="portifolio">
+    <h2>Portifólio</h2>
+    <p>Atividade de Banco de Dados: 
+        <a href="https://univirtus.uninter.com/ava/repositorio/SistemaRepositorioPublico?id=JcbQ9MzjileoVGF47aHO9vEL7x/pd4bj2dc5QHT9PDA1qyPlTuBGpziBLyGTdNfE6RDuiKBh/ctoc9ePnyGalX2bLjb9CF7JLqvBmOBTYr655weISoLMuRs+0ew+dCYp" 
+        target="_blank">Acesse clicando aqui</a><br>
+        Atividade de Linguagem de Programação: 
+        <a href="https://univirtuscdn.uninter.com/INTERACAO/MECUBBUIMUOKQTI/A517C1FC209B92413C3FBAF025DB8446.pdf?response-content-disposition=inline%3B%20filename%3D%22Atividade%20pratica%20-%205179418%20-%20Jessica%20Gefe%20(LP_2025).pdf%22&Policy=eyAiU3RhdGVtZW50IjogW3siUmVzb3VyY2UiOiJodHRwczovL3VuaXZpcnR1c2Nkbi51bmludGVyLmNvbS9JTlRFUkFDQU8vTUVDVUJCVUlNVU9LUVRJL0E1MTdDMUZDMjA5QjkyNDEzQzNGQkFGMDI1REI4NDQ2LnBkZj9yZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQiUyMGZpbGVuYW1lJTNEJTIyQXRpdmlkYWRlJTIwcHJhdGljYSUyMC0lMjA1MTc5NDE4JTIwLSUyMEplc3NpY2ElMjBHZWZlJTIwKExQXzIwMjUpLnBkZiUyMiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2MzY4MzI3N319fV19&Signature=eG1ywSu7K36D0NnxEj~3gVC9RY4m3xm5wemMWSdmEU-Sd7bpRfBeB7H26GGV7wyvnbxYXB0quZUG4wrwRIFLdpNBQJueYNBPfvOPzOX7NmHMoJbQo9KcPfM32oGXZmdkmxjKlEWM9gtQ9bsworoxKgSPE5oojgoOdDeyrAZWtKgnOBq4VQDSanP8sebYM5TlEmBShsxddssQHBKW9yejbRfjgGuGYUsdsjX431SB6q3uGNn2eJUqbiqlFahq4q3bbC-wX2KZoYJg806DwmkJ0FpXTv2UbvDz5LP6mIXyGBRCCGne23GB3GFEtSa~NELkWpmhOIkTVn-jgpNK0jd8tA__&Key-Pair-Id=APKAJTPK6H7S3I6HWXHQ"
+        target="_blank">Acesse clicando aqui</a><br>
+    </p>
+</section>
+
+<!--configurando validação-->
+<section id="contato">
+    <h2>Contato</h2>
+    <form id="contactForm" novalidate>
+        <div>
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome">
+        </div>
+
+        <div>
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email">
+        </div>
+
+        <div>
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem"></textarea>
+        </div>
+
+        <button type="submit">Enviar Mensagem</button>
+
+    </form>
+    <p id="feedbackMessage" style="display:none;"></p>
+</section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
